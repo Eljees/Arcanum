@@ -11,7 +11,8 @@
 **ARCANUM · Phantasm Duel** is an open-source collectible card game prototype that runs
 entirely in the browser — no build step, no dependencies, no server.
 
-- **Play**: open `index.html`, pick a mode on the setup screen — **play against the built-in AI**
+- **Play**: live at <https://andersonzhao.github.io/Arcanum/> (or open `index.html` locally),
+  pick a mode on the setup screen — **play against the built-in AI**
   or two-player hotseat on one device. Seven preset decks are ready to play (see below).
   Online play is still on the roadmap (design doc: [docs/networking.md](docs/networking.md)).
 - **Deck builder**: open `deck-editor.html` to build, validate, auto-fill, save
@@ -113,8 +114,9 @@ bounce/tap/counter/draw/gainLife/pump 等），无需改引擎——细节见
 
 ## 在线试玩
 
-启用 GitHub Pages（Settings → Pages → Source 选 `main` / `root`）后：
-`https://andersonzhao.github.io/Arcanum/` —— 纯静态站点，直接就是游戏本体。
+**<https://andersonzhao.github.io/Arcanum/>** —— GitHub Pages 托管的纯静态站点，
+打开就是游戏本体，无需安装或构建。同一批断言也能在浏览器里跑：
+[tests.html](https://andersonzhao.github.io/Arcanum/tests.html)（标题显示 `ALL PASS` 即全绿）。
 
 ## 路线图
 
@@ -127,7 +129,7 @@ bounce/tap/counter/draw/gainLife/pump 等），无需改引擎——细节见
   补 7 项回归单测（共 59 项）
 - [x] v0.6 卡池扩充：+32 张原创卡（含 6 张多色卡，共 91 张）+ 5 副新预组（共 7 副），
   补 8 项单测（共 67 项，含预组颜色闭合与数据自洽检查）
-- [ ] GitHub Pages 部署，浏览器直接玩
+- [x] GitHub Pages 部署，浏览器直接玩（<https://andersonzhao.github.io/Arcanum/>）
 - [ ] 联网对战（客户端-服务器，参考 XMage 架构；设计稿见 docs/networking.md）
 
 ## 参与贡献
